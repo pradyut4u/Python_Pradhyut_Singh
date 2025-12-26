@@ -1,0 +1,883 @@
+2025-12-25 12:50:20 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 12:50:20 | ERROR | Agent: ArithmeticAgent | Input: {'value': Decimal('30.00'), 'operand_b': Decimal('50'), 'operation': 'add'} | Output: ('operation', 'add') | Status: error
+2025-12-25 12:50:20 | ERROR | Agent: AuditAgent | Input: {'value': None} | Output: [<class 'decimal.ConversionSyntax'>] | Status: error
+2025-12-25 12:54:37 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 12:54:37 | ERROR | Agent: ArithmeticAgent | Input: {'value': Decimal('30.00'), 'operand_b': Decimal('50'), 'operation': 'add'} | Output: ('operation', 'add') | Status: error
+2025-12-25 12:54:37 | ERROR | Agent: AuditAgent | Input: {'value': None} | Output: [<class 'decimal.ConversionSyntax'>] | Status: error
+2025-12-25 12:58:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 12:58:28 | ERROR | Agent: ArithmeticAgent | Input: Math Error | Output: Division by zero is not allowed | Status: error
+2025-12-25 12:59:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 12:59:18 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('30.00'), 'b': Decimal('50'), 'op': '/'} | Output: 0.60 | Status: success
+2025-12-25 12:59:18 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.60')} | Output: Passed | Status: success
+2025-12-25 12:59:37 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 12:59:37 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('30.00'), 'b': Decimal('50'), 'op': '+'} | Output: 80.00 | Status: success
+2025-12-25 12:59:37 | INFO | Agent: AuditAgent | Input: {'value': Decimal('80.00')} | Output: Passed | Status: success
+2025-12-25 13:02:40 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 13:02:40 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('30.00'), 'b': Decimal('0'), 'op': '+'} | Output: 30.00 | Status: success
+2025-12-25 13:02:40 | INFO | Agent: AuditAgent | Input: {'value': Decimal('30.00')} | Output: PASSED | Status: success
+2025-12-25 13:02:49 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('200'), 'percentage': Decimal('15')} | Output: 30.00 | Status: success
+2025-12-25 13:02:49 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('30.00'), 'b': Decimal('0'), 'op': '/'} | Output: 30.00 | Status: success
+2025-12-25 13:02:49 | INFO | Agent: AuditAgent | Input: {'value': Decimal('30.00')} | Output: PASSED | Status: success
+2025-12-25 13:21:29 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:21:29 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('0'), 'op': '/'} | Output: 45.00 | Status: success
+2025-12-25 13:21:29 | INFO | Agent: AuditAgent | Input: {'value': Decimal('45.00')} | Output: PASSED | Status: success
+2025-12-25 13:26:40 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:26:40 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('0'), 'op': '/'} | Output: 45.00 | Status: success
+2025-12-25 13:26:40 | INFO | Agent: AuditAgent | Input: {'value': Decimal('45.00')} | Output: PASSED | Status: success
+2025-12-25 13:27:50 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:27:50 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('0'), 'op': '/'} | Output: 45.00 | Status: success
+2025-12-25 13:27:50 | INFO | Agent: AuditAgent | Input: {'value': Decimal('45.00')} | Output: PASSED | Status: success
+2025-12-25 13:28:24 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:28:24 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('10'), 'op': '+'} | Output: 55.00 | Status: success
+2025-12-25 13:28:24 | INFO | Agent: AuditAgent | Input: {'value': Decimal('55.00')} | Output: PASSED | Status: success
+2025-12-25 13:29:31 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:29:31 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('10'), 'op': '/'} | Output: 55.00 | Status: success
+2025-12-25 13:29:31 | INFO | Agent: AuditAgent | Input: {'value': Decimal('55.00')} | Output: PASSED | Status: success
+2025-12-25 13:30:03 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:30:03 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('10'), 'op': '/'} | Output: 4.50 | Status: success
+2025-12-25 13:30:03 | INFO | Agent: AuditAgent | Input: {'value': Decimal('4.50')} | Output: PASSED | Status: success
+2025-12-25 13:30:11 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:30:11 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 13:30:51 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:30:51 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 13:35:22 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:35:22 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 13:39:15 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:39:15 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 13:39:15 | WARNING | Task AuditAgent with path ('__pregel_pull', 'AuditAgent') wrote to unknown channel branch:to:END, ignoring it.
+2025-12-25 13:39:37 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:39:37 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('20'), 'op': '/'} | Output: 2.25 | Status: success
+2025-12-25 13:39:37 | INFO | Agent: AuditAgent | Input: {'value': Decimal('2.25')} | Output: PASSED | Status: success
+2025-12-25 13:39:37 | WARNING | Task AuditAgent with path ('__pregel_pull', 'AuditAgent') wrote to unknown channel branch:to:END, ignoring it.
+2025-12-25 13:43:22 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:43:22 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('100.00'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1100.00 | Status: success
+2025-12-25 13:43:22 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:45:40 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 13:45:40 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('20'), 'op': '/'} | Output: 2.25 | Status: success
+2025-12-25 13:45:40 | INFO | Agent: AuditAgent | Input: {'value': Decimal('2.25')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('100.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 100.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('100.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100.00'), 'percentage': Decimal('10')} | Output: 10.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('10.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 10.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('10.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('10.00'), 'percentage': Decimal('10')} | Output: 1.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('1.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 1.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1.00'), 'percentage': Decimal('10')} | Output: 0.10 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0.10'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.10 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.10')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('0.10'), 'percentage': Decimal('10')} | Output: 0.01 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0.01'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.01 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.01')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('0.01'), 'percentage': Decimal('10')} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('0.00'), 'percentage': Decimal('10')} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('0.00'), 'percentage': Decimal('10')} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0.00'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.00 | Status: success
+2025-12-25 13:47:59 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success
+2025-12-25 13:47:59 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('0.00'), 'percentage': Decimal('10')} | Output: 0.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('100.00'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1100.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('110.00'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1110.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1110.00')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1110.00'), 'percentage': Decimal('10')} | Output: 111.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.00'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.00 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.00')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.00'), 'percentage': Decimal('10')} | Output: 111.10 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.10'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.10 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.10')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.10'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: AuditAgent | Input: {'value': Decimal('1111.11')} | Output: PASSED | Status: success
+2025-12-25 13:49:57 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1111.11'), 'percentage': Decimal('10')} | Output: 111.11 | Status: success
+2025-12-25 13:49:57 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('111.11'), 'b': Decimal('1000'), 'op': 'add'} | Output: 1111.11 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1331.00'), 'percentage': Decimal('10')} | Output: 133.10 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1331.00'), 'interest': Decimal('133.10')} | Output: 1464.10 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1464.10')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1464.10'), 'percentage': Decimal('10')} | Output: 146.41 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1464.10'), 'interest': Decimal('146.41')} | Output: 1610.51 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1610.51')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1610.51'), 'percentage': Decimal('10')} | Output: 161.05 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1610.51'), 'interest': Decimal('161.05')} | Output: 1771.56 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1771.56')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1771.56'), 'percentage': Decimal('10')} | Output: 177.16 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1771.56'), 'interest': Decimal('177.16')} | Output: 1948.72 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1948.72')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1948.72'), 'percentage': Decimal('10')} | Output: 194.87 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1948.72'), 'interest': Decimal('194.87')} | Output: 2143.59 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2143.59')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2143.59'), 'percentage': Decimal('10')} | Output: 214.36 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2143.59'), 'interest': Decimal('214.36')} | Output: 2357.95 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2357.95')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2357.95'), 'percentage': Decimal('10')} | Output: 235.80 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2357.95'), 'interest': Decimal('235.80')} | Output: 2593.75 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2593.75')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2593.75'), 'percentage': Decimal('10')} | Output: 259.38 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2593.75'), 'interest': Decimal('259.38')} | Output: 2853.13 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2853.13')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2853.13'), 'percentage': Decimal('10')} | Output: 285.31 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2853.13'), 'interest': Decimal('285.31')} | Output: 3138.44 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3138.44')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3138.44'), 'percentage': Decimal('10')} | Output: 313.84 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3138.44'), 'interest': Decimal('313.84')} | Output: 3452.28 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3452.28')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3452.28'), 'percentage': Decimal('10')} | Output: 345.23 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3452.28'), 'interest': Decimal('345.23')} | Output: 3797.51 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3797.51')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3797.51'), 'percentage': Decimal('10')} | Output: 379.75 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3797.51'), 'interest': Decimal('379.75')} | Output: 4177.26 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4177.26')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4177.26'), 'percentage': Decimal('10')} | Output: 417.73 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4177.26'), 'interest': Decimal('417.73')} | Output: 4594.99 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4594.99')} | Output: PASSED | Status: success
+2025-12-25 13:52:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4594.99'), 'percentage': Decimal('10')} | Output: 459.50 | Status: success
+2025-12-25 13:52:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4594.99'), 'interest': Decimal('459.50')} | Output: 5054.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1331.00'), 'percentage': Decimal('10')} | Output: 133.10 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1331.00'), 'interest': Decimal('133.10')} | Output: 1464.10 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1464.10')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1464.10'), 'percentage': Decimal('10')} | Output: 146.41 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1464.10'), 'interest': Decimal('146.41')} | Output: 1610.51 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1610.51')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1610.51'), 'percentage': Decimal('10')} | Output: 161.05 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1610.51'), 'interest': Decimal('161.05')} | Output: 1771.56 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1771.56')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1771.56'), 'percentage': Decimal('10')} | Output: 177.16 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1771.56'), 'interest': Decimal('177.16')} | Output: 1948.72 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1948.72')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1948.72'), 'percentage': Decimal('10')} | Output: 194.87 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1948.72'), 'interest': Decimal('194.87')} | Output: 2143.59 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2143.59')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2143.59'), 'percentage': Decimal('10')} | Output: 214.36 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2143.59'), 'interest': Decimal('214.36')} | Output: 2357.95 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2357.95')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2357.95'), 'percentage': Decimal('10')} | Output: 235.80 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2357.95'), 'interest': Decimal('235.80')} | Output: 2593.75 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2593.75')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2593.75'), 'percentage': Decimal('10')} | Output: 259.38 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2593.75'), 'interest': Decimal('259.38')} | Output: 2853.13 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2853.13')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2853.13'), 'percentage': Decimal('10')} | Output: 285.31 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2853.13'), 'interest': Decimal('285.31')} | Output: 3138.44 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3138.44')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3138.44'), 'percentage': Decimal('10')} | Output: 313.84 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3138.44'), 'interest': Decimal('313.84')} | Output: 3452.28 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3452.28')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3452.28'), 'percentage': Decimal('10')} | Output: 345.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3452.28'), 'interest': Decimal('345.23')} | Output: 3797.51 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3797.51')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3797.51'), 'percentage': Decimal('10')} | Output: 379.75 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3797.51'), 'interest': Decimal('379.75')} | Output: 4177.26 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4177.26')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4177.26'), 'percentage': Decimal('10')} | Output: 417.73 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4177.26'), 'interest': Decimal('417.73')} | Output: 4594.99 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4594.99')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4594.99'), 'percentage': Decimal('10')} | Output: 459.50 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4594.99'), 'interest': Decimal('459.50')} | Output: 5054.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5054.49')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5054.49'), 'percentage': Decimal('10')} | Output: 505.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5054.49'), 'interest': Decimal('505.45')} | Output: 5559.94 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5559.94')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5559.94'), 'percentage': Decimal('10')} | Output: 555.99 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5559.94'), 'interest': Decimal('555.99')} | Output: 6115.93 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('6115.93')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('6115.93'), 'percentage': Decimal('10')} | Output: 611.59 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('6115.93'), 'interest': Decimal('611.59')} | Output: 6727.52 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('6727.52')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('6727.52'), 'percentage': Decimal('10')} | Output: 672.75 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('6727.52'), 'interest': Decimal('672.75')} | Output: 7400.27 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('7400.27')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('7400.27'), 'percentage': Decimal('10')} | Output: 740.03 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('7400.27'), 'interest': Decimal('740.03')} | Output: 8140.30 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('8140.30')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('8140.30'), 'percentage': Decimal('10')} | Output: 814.03 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('8140.30'), 'interest': Decimal('814.03')} | Output: 8954.33 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('8954.33')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('8954.33'), 'percentage': Decimal('10')} | Output: 895.43 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('8954.33'), 'interest': Decimal('895.43')} | Output: 9849.76 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('9849.76')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('9849.76'), 'percentage': Decimal('10')} | Output: 984.98 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('9849.76'), 'interest': Decimal('984.98')} | Output: 10834.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('10834.74')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('10834.74'), 'percentage': Decimal('10')} | Output: 1083.47 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('10834.74'), 'interest': Decimal('1083.47')} | Output: 11918.21 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('11918.21')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('11918.21'), 'percentage': Decimal('10')} | Output: 1191.82 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('11918.21'), 'interest': Decimal('1191.82')} | Output: 13110.03 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('13110.03')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('13110.03'), 'percentage': Decimal('10')} | Output: 1311.00 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('13110.03'), 'interest': Decimal('1311.00')} | Output: 14421.03 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('14421.03')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('14421.03'), 'percentage': Decimal('10')} | Output: 1442.10 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('14421.03'), 'interest': Decimal('1442.10')} | Output: 15863.13 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('15863.13')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('15863.13'), 'percentage': Decimal('10')} | Output: 1586.31 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('15863.13'), 'interest': Decimal('1586.31')} | Output: 17449.44 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('17449.44')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('17449.44'), 'percentage': Decimal('10')} | Output: 1744.94 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('17449.44'), 'interest': Decimal('1744.94')} | Output: 19194.38 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('19194.38')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('19194.38'), 'percentage': Decimal('10')} | Output: 1919.44 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('19194.38'), 'interest': Decimal('1919.44')} | Output: 21113.82 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('21113.82')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('21113.82'), 'percentage': Decimal('10')} | Output: 2111.38 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('21113.82'), 'interest': Decimal('2111.38')} | Output: 23225.20 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('23225.20')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('23225.20'), 'percentage': Decimal('10')} | Output: 2322.52 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('23225.20'), 'interest': Decimal('2322.52')} | Output: 25547.72 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('25547.72')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('25547.72'), 'percentage': Decimal('10')} | Output: 2554.77 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('25547.72'), 'interest': Decimal('2554.77')} | Output: 28102.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('28102.49')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('28102.49'), 'percentage': Decimal('10')} | Output: 2810.25 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('28102.49'), 'interest': Decimal('2810.25')} | Output: 30912.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('30912.74')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('30912.74'), 'percentage': Decimal('10')} | Output: 3091.27 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('30912.74'), 'interest': Decimal('3091.27')} | Output: 34004.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('34004.01')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('34004.01'), 'percentage': Decimal('10')} | Output: 3400.40 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('34004.01'), 'interest': Decimal('3400.40')} | Output: 37404.41 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('37404.41')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('37404.41'), 'percentage': Decimal('10')} | Output: 3740.44 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('37404.41'), 'interest': Decimal('3740.44')} | Output: 41144.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('41144.85')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('41144.85'), 'percentage': Decimal('10')} | Output: 4114.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('41144.85'), 'interest': Decimal('4114.49')} | Output: 45259.34 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('45259.34')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('45259.34'), 'percentage': Decimal('10')} | Output: 4525.93 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('45259.34'), 'interest': Decimal('4525.93')} | Output: 49785.27 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('49785.27')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('49785.27'), 'percentage': Decimal('10')} | Output: 4978.53 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('49785.27'), 'interest': Decimal('4978.53')} | Output: 54763.80 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('54763.80')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('54763.80'), 'percentage': Decimal('10')} | Output: 5476.38 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('54763.80'), 'interest': Decimal('5476.38')} | Output: 60240.18 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('60240.18')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('60240.18'), 'percentage': Decimal('10')} | Output: 6024.02 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('60240.18'), 'interest': Decimal('6024.02')} | Output: 66264.20 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('66264.20')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('66264.20'), 'percentage': Decimal('10')} | Output: 6626.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('66264.20'), 'interest': Decimal('6626.42')} | Output: 72890.62 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('72890.62')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('72890.62'), 'percentage': Decimal('10')} | Output: 7289.06 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('72890.62'), 'interest': Decimal('7289.06')} | Output: 80179.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('80179.68')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('80179.68'), 'percentage': Decimal('10')} | Output: 8017.97 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('80179.68'), 'interest': Decimal('8017.97')} | Output: 88197.65 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('88197.65')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('88197.65'), 'percentage': Decimal('10')} | Output: 8819.77 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('88197.65'), 'interest': Decimal('8819.77')} | Output: 97017.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('97017.42')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('97017.42'), 'percentage': Decimal('10')} | Output: 9701.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('97017.42'), 'interest': Decimal('9701.74')} | Output: 106719.16 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('106719.16')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('106719.16'), 'percentage': Decimal('10')} | Output: 10671.92 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('106719.16'), 'interest': Decimal('10671.92')} | Output: 117391.08 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('117391.08')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('117391.08'), 'percentage': Decimal('10')} | Output: 11739.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('117391.08'), 'interest': Decimal('11739.11')} | Output: 129130.19 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('129130.19')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('129130.19'), 'percentage': Decimal('10')} | Output: 12913.02 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('129130.19'), 'interest': Decimal('12913.02')} | Output: 142043.21 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('142043.21')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('142043.21'), 'percentage': Decimal('10')} | Output: 14204.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('142043.21'), 'interest': Decimal('14204.32')} | Output: 156247.53 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('156247.53')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('156247.53'), 'percentage': Decimal('10')} | Output: 15624.75 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('156247.53'), 'interest': Decimal('15624.75')} | Output: 171872.28 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('171872.28')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('171872.28'), 'percentage': Decimal('10')} | Output: 17187.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('171872.28'), 'interest': Decimal('17187.23')} | Output: 189059.51 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('189059.51')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('189059.51'), 'percentage': Decimal('10')} | Output: 18905.95 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('189059.51'), 'interest': Decimal('18905.95')} | Output: 207965.46 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('207965.46')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('207965.46'), 'percentage': Decimal('10')} | Output: 20796.55 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('207965.46'), 'interest': Decimal('20796.55')} | Output: 228762.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('228762.01')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('228762.01'), 'percentage': Decimal('10')} | Output: 22876.20 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('228762.01'), 'interest': Decimal('22876.20')} | Output: 251638.21 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('251638.21')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('251638.21'), 'percentage': Decimal('10')} | Output: 25163.82 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('251638.21'), 'interest': Decimal('25163.82')} | Output: 276802.03 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('276802.03')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('276802.03'), 'percentage': Decimal('10')} | Output: 27680.20 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('276802.03'), 'interest': Decimal('27680.20')} | Output: 304482.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('304482.23')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('304482.23'), 'percentage': Decimal('10')} | Output: 30448.22 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('304482.23'), 'interest': Decimal('30448.22')} | Output: 334930.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('334930.45')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('334930.45'), 'percentage': Decimal('10')} | Output: 33493.05 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('334930.45'), 'interest': Decimal('33493.05')} | Output: 368423.50 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('368423.50')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('368423.50'), 'percentage': Decimal('10')} | Output: 36842.35 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('368423.50'), 'interest': Decimal('36842.35')} | Output: 405265.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('405265.85')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('405265.85'), 'percentage': Decimal('10')} | Output: 40526.59 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('405265.85'), 'interest': Decimal('40526.59')} | Output: 445792.44 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('445792.44')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('445792.44'), 'percentage': Decimal('10')} | Output: 44579.24 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('445792.44'), 'interest': Decimal('44579.24')} | Output: 490371.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('490371.68')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('490371.68'), 'percentage': Decimal('10')} | Output: 49037.17 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('490371.68'), 'interest': Decimal('49037.17')} | Output: 539408.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('539408.85')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('539408.85'), 'percentage': Decimal('10')} | Output: 53940.89 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('539408.85'), 'interest': Decimal('53940.89')} | Output: 593349.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('593349.74')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('593349.74'), 'percentage': Decimal('10')} | Output: 59334.97 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('593349.74'), 'interest': Decimal('59334.97')} | Output: 652684.71 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('652684.71')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('652684.71'), 'percentage': Decimal('10')} | Output: 65268.47 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('652684.71'), 'interest': Decimal('65268.47')} | Output: 717953.18 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('717953.18')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('717953.18'), 'percentage': Decimal('10')} | Output: 71795.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('717953.18'), 'interest': Decimal('71795.32')} | Output: 789748.50 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('789748.50')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('789748.50'), 'percentage': Decimal('10')} | Output: 78974.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('789748.50'), 'interest': Decimal('78974.85')} | Output: 868723.35 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('868723.35')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('868723.35'), 'percentage': Decimal('10')} | Output: 86872.34 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('868723.35'), 'interest': Decimal('86872.34')} | Output: 955595.69 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('955595.69')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('955595.69'), 'percentage': Decimal('10')} | Output: 95559.57 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('955595.69'), 'interest': Decimal('95559.57')} | Output: 1051155.26 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1051155.26')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1051155.26'), 'percentage': Decimal('10')} | Output: 105115.53 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1051155.26'), 'interest': Decimal('105115.53')} | Output: 1156270.79 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1156270.79')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1156270.79'), 'percentage': Decimal('10')} | Output: 115627.08 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1156270.79'), 'interest': Decimal('115627.08')} | Output: 1271897.87 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1271897.87')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1271897.87'), 'percentage': Decimal('10')} | Output: 127189.79 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1271897.87'), 'interest': Decimal('127189.79')} | Output: 1399087.66 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1399087.66')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1399087.66'), 'percentage': Decimal('10')} | Output: 139908.77 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1399087.66'), 'interest': Decimal('139908.77')} | Output: 1538996.43 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1538996.43')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1538996.43'), 'percentage': Decimal('10')} | Output: 153899.64 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1538996.43'), 'interest': Decimal('153899.64')} | Output: 1692896.07 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1692896.07')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1692896.07'), 'percentage': Decimal('10')} | Output: 169289.61 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1692896.07'), 'interest': Decimal('169289.61')} | Output: 1862185.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1862185.68')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1862185.68'), 'percentage': Decimal('10')} | Output: 186218.57 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1862185.68'), 'interest': Decimal('186218.57')} | Output: 2048404.25 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2048404.25')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2048404.25'), 'percentage': Decimal('10')} | Output: 204840.43 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2048404.25'), 'interest': Decimal('204840.43')} | Output: 2253244.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2253244.68')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2253244.68'), 'percentage': Decimal('10')} | Output: 225324.47 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2253244.68'), 'interest': Decimal('225324.47')} | Output: 2478569.15 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2478569.15')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2478569.15'), 'percentage': Decimal('10')} | Output: 247856.92 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2478569.15'), 'interest': Decimal('247856.92')} | Output: 2726426.07 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2726426.07')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2726426.07'), 'percentage': Decimal('10')} | Output: 272642.61 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2726426.07'), 'interest': Decimal('272642.61')} | Output: 2999068.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2999068.68')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2999068.68'), 'percentage': Decimal('10')} | Output: 299906.87 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2999068.68'), 'interest': Decimal('299906.87')} | Output: 3298975.55 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3298975.55')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3298975.55'), 'percentage': Decimal('10')} | Output: 329897.56 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3298975.55'), 'interest': Decimal('329897.56')} | Output: 3628873.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3628873.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3628873.11'), 'percentage': Decimal('10')} | Output: 362887.31 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3628873.11'), 'interest': Decimal('362887.31')} | Output: 3991760.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3991760.42')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3991760.42'), 'percentage': Decimal('10')} | Output: 399176.04 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3991760.42'), 'interest': Decimal('399176.04')} | Output: 4390936.46 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4390936.46')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4390936.46'), 'percentage': Decimal('10')} | Output: 439093.65 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4390936.46'), 'interest': Decimal('439093.65')} | Output: 4830030.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4830030.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4830030.11'), 'percentage': Decimal('10')} | Output: 483003.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4830030.11'), 'interest': Decimal('483003.01')} | Output: 5313033.12 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5313033.12')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5313033.12'), 'percentage': Decimal('10')} | Output: 531303.31 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5313033.12'), 'interest': Decimal('531303.31')} | Output: 5844336.43 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5844336.43')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5844336.43'), 'percentage': Decimal('10')} | Output: 584433.64 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5844336.43'), 'interest': Decimal('584433.64')} | Output: 6428770.07 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('6428770.07')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('6428770.07'), 'percentage': Decimal('10')} | Output: 642877.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('6428770.07'), 'interest': Decimal('642877.01')} | Output: 7071647.08 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('7071647.08')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('7071647.08'), 'percentage': Decimal('10')} | Output: 707164.71 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('7071647.08'), 'interest': Decimal('707164.71')} | Output: 7778811.79 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('7778811.79')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('7778811.79'), 'percentage': Decimal('10')} | Output: 777881.18 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('7778811.79'), 'interest': Decimal('777881.18')} | Output: 8556692.97 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('8556692.97')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('8556692.97'), 'percentage': Decimal('10')} | Output: 855669.30 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('8556692.97'), 'interest': Decimal('855669.30')} | Output: 9412362.27 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('9412362.27')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('9412362.27'), 'percentage': Decimal('10')} | Output: 941236.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('9412362.27'), 'interest': Decimal('941236.23')} | Output: 10353598.50 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('10353598.50')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('10353598.50'), 'percentage': Decimal('10')} | Output: 1035359.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('10353598.50'), 'interest': Decimal('1035359.85')} | Output: 11388958.35 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('11388958.35')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('11388958.35'), 'percentage': Decimal('10')} | Output: 1138895.84 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('11388958.35'), 'interest': Decimal('1138895.84')} | Output: 12527854.19 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('12527854.19')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('12527854.19'), 'percentage': Decimal('10')} | Output: 1252785.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('12527854.19'), 'interest': Decimal('1252785.42')} | Output: 13780639.61 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('13780639.61')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('13780639.61'), 'percentage': Decimal('10')} | Output: 1378063.96 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('13780639.61'), 'interest': Decimal('1378063.96')} | Output: 15158703.57 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('15158703.57')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('15158703.57'), 'percentage': Decimal('10')} | Output: 1515870.36 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('15158703.57'), 'interest': Decimal('1515870.36')} | Output: 16674573.93 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('16674573.93')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('16674573.93'), 'percentage': Decimal('10')} | Output: 1667457.39 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('16674573.93'), 'interest': Decimal('1667457.39')} | Output: 18342031.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('18342031.32')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('18342031.32'), 'percentage': Decimal('10')} | Output: 1834203.13 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('18342031.32'), 'interest': Decimal('1834203.13')} | Output: 20176234.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('20176234.45')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('20176234.45'), 'percentage': Decimal('10')} | Output: 2017623.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('20176234.45'), 'interest': Decimal('2017623.45')} | Output: 22193857.90 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('22193857.90')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('22193857.90'), 'percentage': Decimal('10')} | Output: 2219385.79 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('22193857.90'), 'interest': Decimal('2219385.79')} | Output: 24413243.69 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('24413243.69')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('24413243.69'), 'percentage': Decimal('10')} | Output: 2441324.37 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('24413243.69'), 'interest': Decimal('2441324.37')} | Output: 26854568.06 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('26854568.06')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('26854568.06'), 'percentage': Decimal('10')} | Output: 2685456.81 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('26854568.06'), 'interest': Decimal('2685456.81')} | Output: 29540024.87 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('29540024.87')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('29540024.87'), 'percentage': Decimal('10')} | Output: 2954002.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('29540024.87'), 'interest': Decimal('2954002.49')} | Output: 32494027.36 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('32494027.36')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('32494027.36'), 'percentage': Decimal('10')} | Output: 3249402.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('32494027.36'), 'interest': Decimal('3249402.74')} | Output: 35743430.10 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('35743430.10')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('35743430.10'), 'percentage': Decimal('10')} | Output: 3574343.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('35743430.10'), 'interest': Decimal('3574343.01')} | Output: 39317773.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('39317773.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('39317773.11'), 'percentage': Decimal('10')} | Output: 3931777.31 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('39317773.11'), 'interest': Decimal('3931777.31')} | Output: 43249550.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('43249550.42')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('43249550.42'), 'percentage': Decimal('10')} | Output: 4324955.04 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('43249550.42'), 'interest': Decimal('4324955.04')} | Output: 47574505.46 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('47574505.46')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('47574505.46'), 'percentage': Decimal('10')} | Output: 4757450.55 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('47574505.46'), 'interest': Decimal('4757450.55')} | Output: 52331956.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('52331956.01')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('52331956.01'), 'percentage': Decimal('10')} | Output: 5233195.60 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('52331956.01'), 'interest': Decimal('5233195.60')} | Output: 57565151.61 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('57565151.61')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('57565151.61'), 'percentage': Decimal('10')} | Output: 5756515.16 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('57565151.61'), 'interest': Decimal('5756515.16')} | Output: 63321666.77 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('63321666.77')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('63321666.77'), 'percentage': Decimal('10')} | Output: 6332166.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('63321666.77'), 'interest': Decimal('6332166.68')} | Output: 69653833.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('69653833.45')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('69653833.45'), 'percentage': Decimal('10')} | Output: 6965383.35 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('69653833.45'), 'interest': Decimal('6965383.35')} | Output: 76619216.80 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('76619216.80')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('76619216.80'), 'percentage': Decimal('10')} | Output: 7661921.68 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('76619216.80'), 'interest': Decimal('7661921.68')} | Output: 84281138.48 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('84281138.48')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('84281138.48'), 'percentage': Decimal('10')} | Output: 8428113.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('84281138.48'), 'interest': Decimal('8428113.85')} | Output: 92709252.33 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('92709252.33')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('92709252.33'), 'percentage': Decimal('10')} | Output: 9270925.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('92709252.33'), 'interest': Decimal('9270925.23')} | Output: 101980177.56 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('101980177.56')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('101980177.56'), 'percentage': Decimal('10')} | Output: 10198017.76 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('101980177.56'), 'interest': Decimal('10198017.76')} | Output: 112178195.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('112178195.32')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('112178195.32'), 'percentage': Decimal('10')} | Output: 11217819.53 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('112178195.32'), 'interest': Decimal('11217819.53')} | Output: 123396014.85 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('123396014.85')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('123396014.85'), 'percentage': Decimal('10')} | Output: 12339601.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('123396014.85'), 'interest': Decimal('12339601.49')} | Output: 135735616.34 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('135735616.34')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('135735616.34'), 'percentage': Decimal('10')} | Output: 13573561.63 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('135735616.34'), 'interest': Decimal('13573561.63')} | Output: 149309177.97 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('149309177.97')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('149309177.97'), 'percentage': Decimal('10')} | Output: 14930917.80 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('149309177.97'), 'interest': Decimal('14930917.80')} | Output: 164240095.77 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('164240095.77')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('164240095.77'), 'percentage': Decimal('10')} | Output: 16424009.58 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('164240095.77'), 'interest': Decimal('16424009.58')} | Output: 180664105.35 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('180664105.35')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('180664105.35'), 'percentage': Decimal('10')} | Output: 18066410.54 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('180664105.35'), 'interest': Decimal('18066410.54')} | Output: 198730515.89 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('198730515.89')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('198730515.89'), 'percentage': Decimal('10')} | Output: 19873051.59 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('198730515.89'), 'interest': Decimal('19873051.59')} | Output: 218603567.48 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('218603567.48')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('218603567.48'), 'percentage': Decimal('10')} | Output: 21860356.75 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('218603567.48'), 'interest': Decimal('21860356.75')} | Output: 240463924.23 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('240463924.23')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('240463924.23'), 'percentage': Decimal('10')} | Output: 24046392.42 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('240463924.23'), 'interest': Decimal('24046392.42')} | Output: 264510316.65 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('264510316.65')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('264510316.65'), 'percentage': Decimal('10')} | Output: 26451031.67 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('264510316.65'), 'interest': Decimal('26451031.67')} | Output: 290961348.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('290961348.32')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('290961348.32'), 'percentage': Decimal('10')} | Output: 29096134.83 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('290961348.32'), 'interest': Decimal('29096134.83')} | Output: 320057483.15 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('320057483.15')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('320057483.15'), 'percentage': Decimal('10')} | Output: 32005748.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('320057483.15'), 'interest': Decimal('32005748.32')} | Output: 352063231.47 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('352063231.47')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('352063231.47'), 'percentage': Decimal('10')} | Output: 35206323.15 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('352063231.47'), 'interest': Decimal('35206323.15')} | Output: 387269554.62 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('387269554.62')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('387269554.62'), 'percentage': Decimal('10')} | Output: 38726955.46 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('387269554.62'), 'interest': Decimal('38726955.46')} | Output: 425996510.08 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('425996510.08')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('425996510.08'), 'percentage': Decimal('10')} | Output: 42599651.01 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('425996510.08'), 'interest': Decimal('42599651.01')} | Output: 468596161.09 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('468596161.09')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('468596161.09'), 'percentage': Decimal('10')} | Output: 46859616.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('468596161.09'), 'interest': Decimal('46859616.11')} | Output: 515455777.20 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('515455777.20')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('515455777.20'), 'percentage': Decimal('10')} | Output: 51545577.72 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('515455777.20'), 'interest': Decimal('51545577.72')} | Output: 567001354.92 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('567001354.92')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('567001354.92'), 'percentage': Decimal('10')} | Output: 56700135.49 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('567001354.92'), 'interest': Decimal('56700135.49')} | Output: 623701490.41 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('623701490.41')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('623701490.41'), 'percentage': Decimal('10')} | Output: 62370149.04 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('623701490.41'), 'interest': Decimal('62370149.04')} | Output: 686071639.45 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('686071639.45')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('686071639.45'), 'percentage': Decimal('10')} | Output: 68607163.95 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('686071639.45'), 'interest': Decimal('68607163.95')} | Output: 754678803.40 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('754678803.40')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('754678803.40'), 'percentage': Decimal('10')} | Output: 75467880.34 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('754678803.40'), 'interest': Decimal('75467880.34')} | Output: 830146683.74 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('830146683.74')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('830146683.74'), 'percentage': Decimal('10')} | Output: 83014668.37 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('830146683.74'), 'interest': Decimal('83014668.37')} | Output: 913161352.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('913161352.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('913161352.11'), 'percentage': Decimal('10')} | Output: 91316135.21 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('913161352.11'), 'interest': Decimal('91316135.21')} | Output: 1004477487.32 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1004477487.32')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1004477487.32'), 'percentage': Decimal('10')} | Output: 100447748.73 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1004477487.32'), 'interest': Decimal('100447748.73')} | Output: 1104925236.05 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1104925236.05')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1104925236.05'), 'percentage': Decimal('10')} | Output: 110492523.61 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1104925236.05'), 'interest': Decimal('110492523.61')} | Output: 1215417759.66 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1215417759.66')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1215417759.66'), 'percentage': Decimal('10')} | Output: 121541775.97 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1215417759.66'), 'interest': Decimal('121541775.97')} | Output: 1336959535.63 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1336959535.63')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1336959535.63'), 'percentage': Decimal('10')} | Output: 133695953.56 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1336959535.63'), 'interest': Decimal('133695953.56')} | Output: 1470655489.19 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1470655489.19')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1470655489.19'), 'percentage': Decimal('10')} | Output: 147065548.92 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1470655489.19'), 'interest': Decimal('147065548.92')} | Output: 1617721038.11 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1617721038.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1617721038.11'), 'percentage': Decimal('10')} | Output: 161772103.81 | Status: success
+2025-12-25 13:53:17 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1617721038.11'), 'interest': Decimal('161772103.81')} | Output: 1779493141.92 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1779493141.92')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1779493141.92'), 'percentage': Decimal('10')} | Output: 177949314.19 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1779493141.92'), 'interest': Decimal('177949314.19')} | Output: 1957442456.11 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1957442456.11')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1957442456.11'), 'percentage': Decimal('10')} | Output: 195744245.61 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1957442456.11'), 'interest': Decimal('195744245.61')} | Output: 2153186701.72 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2153186701.72')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2153186701.72'), 'percentage': Decimal('10')} | Output: 215318670.17 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2153186701.72'), 'interest': Decimal('215318670.17')} | Output: 2368505371.89 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2368505371.89')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2368505371.89'), 'percentage': Decimal('10')} | Output: 236850537.19 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2368505371.89'), 'interest': Decimal('236850537.19')} | Output: 2605355909.08 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2605355909.08')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2605355909.08'), 'percentage': Decimal('10')} | Output: 260535590.91 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2605355909.08'), 'interest': Decimal('260535590.91')} | Output: 2865891499.99 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2865891499.99')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2865891499.99'), 'percentage': Decimal('10')} | Output: 286589150.00 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2865891499.99'), 'interest': Decimal('286589150.00')} | Output: 3152480649.99 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3152480649.99')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3152480649.99'), 'percentage': Decimal('10')} | Output: 315248065.00 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3152480649.99'), 'interest': Decimal('315248065.00')} | Output: 3467728714.99 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3467728714.99')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3467728714.99'), 'percentage': Decimal('10')} | Output: 346772871.50 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3467728714.99'), 'interest': Decimal('346772871.50')} | Output: 3814501586.49 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3814501586.49')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3814501586.49'), 'percentage': Decimal('10')} | Output: 381450158.65 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3814501586.49'), 'interest': Decimal('381450158.65')} | Output: 4195951745.14 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4195951745.14')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4195951745.14'), 'percentage': Decimal('10')} | Output: 419595174.51 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4195951745.14'), 'interest': Decimal('419595174.51')} | Output: 4615546919.65 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4615546919.65')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4615546919.65'), 'percentage': Decimal('10')} | Output: 461554691.97 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4615546919.65'), 'interest': Decimal('461554691.97')} | Output: 5077101611.62 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5077101611.62')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5077101611.62'), 'percentage': Decimal('10')} | Output: 507710161.16 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5077101611.62'), 'interest': Decimal('507710161.16')} | Output: 5584811772.78 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('5584811772.78')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('5584811772.78'), 'percentage': Decimal('10')} | Output: 558481177.28 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('5584811772.78'), 'interest': Decimal('558481177.28')} | Output: 6143292950.06 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('6143292950.06')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('6143292950.06'), 'percentage': Decimal('10')} | Output: 614329295.01 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('6143292950.06'), 'interest': Decimal('614329295.01')} | Output: 6757622245.07 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('6757622245.07')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('6757622245.07'), 'percentage': Decimal('10')} | Output: 675762224.51 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('6757622245.07'), 'interest': Decimal('675762224.51')} | Output: 7433384469.58 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('7433384469.58')} | Output: PASSED | Status: success
+2025-12-25 13:53:18 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('7433384469.58'), 'percentage': Decimal('10')} | Output: 743338446.96 | Status: success
+2025-12-25 13:53:18 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('7433384469.58'), 'interest': Decimal('743338446.96')} | Output: 8176722916.54 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1331.00'), 'percentage': Decimal('10')} | Output: 133.10 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1331.00'), 'interest': Decimal('133.10')} | Output: 1464.10 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1464.10')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1464.10'), 'percentage': Decimal('10')} | Output: 146.41 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1464.10'), 'interest': Decimal('146.41')} | Output: 1610.51 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1610.51')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1610.51'), 'percentage': Decimal('10')} | Output: 161.05 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1610.51'), 'interest': Decimal('161.05')} | Output: 1771.56 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1771.56')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1771.56'), 'percentage': Decimal('10')} | Output: 177.16 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1771.56'), 'interest': Decimal('177.16')} | Output: 1948.72 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1948.72')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1948.72'), 'percentage': Decimal('10')} | Output: 194.87 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1948.72'), 'interest': Decimal('194.87')} | Output: 2143.59 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2143.59')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2143.59'), 'percentage': Decimal('10')} | Output: 214.36 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2143.59'), 'interest': Decimal('214.36')} | Output: 2357.95 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2357.95')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2357.95'), 'percentage': Decimal('10')} | Output: 235.80 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2357.95'), 'interest': Decimal('235.80')} | Output: 2593.75 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2593.75')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2593.75'), 'percentage': Decimal('10')} | Output: 259.38 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2593.75'), 'interest': Decimal('259.38')} | Output: 2853.13 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('2853.13')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('2853.13'), 'percentage': Decimal('10')} | Output: 285.31 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('2853.13'), 'interest': Decimal('285.31')} | Output: 3138.44 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3138.44')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3138.44'), 'percentage': Decimal('10')} | Output: 313.84 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3138.44'), 'interest': Decimal('313.84')} | Output: 3452.28 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3452.28')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3452.28'), 'percentage': Decimal('10')} | Output: 345.23 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3452.28'), 'interest': Decimal('345.23')} | Output: 3797.51 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('3797.51')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('3797.51'), 'percentage': Decimal('10')} | Output: 379.75 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('3797.51'), 'interest': Decimal('379.75')} | Output: 4177.26 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4177.26')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4177.26'), 'percentage': Decimal('10')} | Output: 417.73 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4177.26'), 'interest': Decimal('417.73')} | Output: 4594.99 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('4594.99')} | Output: PASSED | Status: success
+2025-12-25 13:53:42 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('4594.99'), 'percentage': Decimal('10')} | Output: 459.50 | Status: success
+2025-12-25 13:53:42 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('4594.99'), 'interest': Decimal('459.50')} | Output: 5054.49 | Status: success
+2025-12-25 13:55:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 13:55:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 13:55:28 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 13:55:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 13:55:28 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 13:55:28 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 14:01:06 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 14:01:06 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 14:01:06 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 14:01:06 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 14:01:06 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 14:01:06 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 16:03:41 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 16:03:41 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 16:04:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 16:04:17 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '/'} | Output: 0.90 | Status: success
+2025-12-25 16:04:17 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.90')} | Output: PASSED | Status: success
+2025-12-25 16:05:48 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 16:05:48 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('20'), 'op': '/'} | Output: 2.25 | Status: success
+2025-12-25 16:05:48 | INFO | Agent: AuditAgent | Input: {'value': Decimal('2.25')} | Output: PASSED | Status: success
+2025-12-25 16:06:04 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 16:06:04 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 16:19:56 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 16:19:56 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 16:19:56 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 16:19:56 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 16:19:56 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 16:19:56 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:41 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:41 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:41 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 16:21:41 | INFO | Agent: AuditAgent | Input: {'Year': 3, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:56 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:56 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 16:21:56 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 16:21:56 | INFO | Agent: AuditAgent | Input: {'Year': 3, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 16:25:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-25 16:25:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-25 16:25:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-25 16:25:33 | INFO | Agent: AuditAgent | Input: {'Year': 3, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-25 19:21:21 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 19:21:21 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '/'} | Output: 0.90 | Status: success
+2025-12-25 19:21:21 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.90')} | Output: PASSED | Status: success
+2025-12-25 19:21:48 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 19:21:48 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: success
+2025-12-25 19:21:48 | INFO | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: success
+2025-12-25 19:56:14 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('0'), 'b': Decimal('0'), 'op': 'add'} | Output: 0.00 | Status: success
+2025-12-25 19:56:14 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success
+2025-12-25 19:56:53 | INFO | Agent: ArithmeticAgent | Input: {'equation': '(100 + 5) / (20 % 7)'} | Output: 17.50 | Status: success
+2025-12-25 19:56:53 | INFO | Agent: AuditAgent | Input: {'value': Decimal('17.50')} | Output: PASSED | Status: success
+2025-12-25 19:57:28 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: division by zero | Status: error
+2025-12-25 20:08:10 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:08:10 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '/'} | Output: 0.90 | Status: success
+2025-12-25 20:08:10 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.90')} | Output: PASSED | Status: success
+2025-12-25 20:09:24 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:09:24 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 20:10:29 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:10:29 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '/'} | Output: 0.90 | Status: success
+2025-12-25 20:10:29 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.90')} | Output: PASSED | Status: success
+2025-12-25 20:10:43 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:10:43 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: success
+2025-12-25 20:10:43 | INFO | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: success
+2025-12-25 20:11:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:11:28 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: success
+2025-12-25 20:11:28 | INFO | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: success
+2025-12-25 20:11:50 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:11:50 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: success
+2025-12-25 20:11:50 | INFO | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: success
+2025-12-25 20:13:37 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:13:37 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: success
+2025-12-25 20:13:37 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: error
+2025-12-25 20:18:07 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:18:07 | ERROR | Agent: ArithmeticAgent | Input: {'a': Decimal('45.00'), 'b': Decimal('50'), 'op': '-'} | Output: -5.00 | Status: error
+2025-12-25 20:18:07 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('-5.00')} | Output: FAILED | Status: error
+2025-12-25 20:18:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:18:28 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-25 20:19:26 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('300'), 'percentage': Decimal('15')} | Output: 45.00 | Status: success
+2025-12-25 20:19:26 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-26 12:32:13 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('15')} | Output: 15.00 | Status: success
+2025-12-26 12:32:13 | ERROR | Agent: ArithmeticAgent | Input: {'a': Decimal('15.00'), 'b': Decimal('15'), 'op': '-'} | Output: 0.00 | Status: error
+2025-12-26 12:32:13 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success 
+2025-12-26 12:32:53 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('15')} | Output: 15.00 | Status: success
+2025-12-26 12:32:53 | ERROR | Agent: ArithmeticAgent | Input: {'a': Decimal('15.00'), 'b': Decimal('14'), 'op': '-'} | Output: 1.00 | Status: error
+2025-12-26 12:32:53 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('1.00')} | Output: PASSED | Status: success 
+2025-12-26 12:33:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('5')} | Output: 5.00 | Status: success
+2025-12-26 12:33:33 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('5.00'), 'b': Decimal('5'), 'op': '-'} | Output: 0.00 | Status: success
+2025-12-26 12:33:33 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success 
+2025-12-26 12:38:24 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('5')} | Output: 5.00 | Status: success
+2025-12-26 12:38:24 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('5.00'), 'b': Decimal('5'), 'op': '-'} | Output: 0.00 | Status: success
+2025-12-26 12:38:24 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('0.00')} | Output: PASSED | Status: success 
+2025-12-26 12:39:47 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('5')} | Output: 5.00 | Status: success
+2025-12-26 12:39:47 | ERROR | Agent: ArithmeticAgent | Input: {'a': Decimal('5.00'), 'b': Decimal('6'), 'op': '-'} | Output: -1.00 | Status: error
+2025-12-26 12:39:47 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('-1.00')} | Output: FAILED | Status: error
+2025-12-26 12:45:17 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:45:17 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('60.00'), 'b': Decimal('30'), 'op': '+'} | Output: 90.00 | Status: success
+2025-12-26 12:45:17 | ERROR | Agent: AuditAgent | Input: {'value': Decimal('90.00')} | Output: PASSED | Status: success 
+2025-12-26 12:47:31 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:47:31 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('60.00'), 'b': Decimal('30'), 'op': '+'} | Output: 90.00 | Status: success
+2025-12-26 12:47:31 | INFO | Agent: AuditAgent | Input: {'value': Decimal('90.00')} | Output: PASSED | Status: success
+2025-12-26 12:48:29 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:48:29 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('60.00'), 'b': Decimal('30'), 'op': '+'} | Output: 90.00 | Status: success
+2025-12-26 12:48:29 | INFO | Agent: AuditAgent | Input: {'value': Decimal('90.00')} | Output: PASSED | Status: success
+2025-12-26 12:48:43 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('30')} | Output: 30.00 | Status: success
+2025-12-26 12:48:43 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-26 12:56:09 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:56:09 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('60.00'), 'b': Decimal('36'), 'op': '-'} | Output: 24.00 | Status: success
+2025-12-26 12:56:09 | INFO | Agent: AuditAgent | Input: {'value': Decimal('24.00')} | Output: PASSED | Status: success
+2025-12-26 12:56:47 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:56:47 | ERROR | Agent: ArithmeticAgent | Input: ERROR | Output: Division by zero | Status: error
+2025-12-26 12:57:51 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('100'), 'percentage': Decimal('60')} | Output: 60.00 | Status: success
+2025-12-26 12:57:51 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('60.00'), 'b': Decimal('30'), 'op': '+'} | Output: 90.00 | Status: success
+2025-12-26 12:57:51 | INFO | Agent: AuditAgent | Input: {'value': Decimal('90.00')} | Output: PASSED | Status: success
+2025-12-26 13:01:01 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('500'), 'percentage': Decimal('6')} | Output: 30.00 | Status: success
+2025-12-26 13:01:01 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('30.00'), 'b': Decimal('300'), 'op': '/'} | Output: 0.10 | Status: success
+2025-12-26 13:01:01 | INFO | Agent: AuditAgent | Input: {'value': Decimal('0.10')} | Output: PASSED | Status: success
+2025-12-26 13:01:28 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('500'), 'percentage': Decimal('50')} | Output: 250.00 | Status: success
+2025-12-26 13:01:28 | INFO | Agent: ArithmeticAgent | Input: {'a': Decimal('250.00'), 'b': Decimal('256'), 'op': '-'} | Output: -6.00 | Status: success
+2025-12-26 13:01:28 | INFO | Agent: AuditAgent | Input: {'value': Decimal('-6.00')} | Output: FAILED | Status: success
+2025-12-26 13:04:06 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-26 13:04:06 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-26 13:04:06 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-26 13:04:06 | INFO | Agent: AuditAgent | Input: {'Year': 3, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
+2025-12-26 13:07:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1000'), 'percentage': Decimal('10')} | Output: 100.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1000'), 'interest': Decimal('100.00')} | Output: 1100.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: AuditAgent | Input: {'Year': 1, 'Value': Decimal('1100.00')} | Output: PASSED | Status: success
+2025-12-26 13:07:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1100.00'), 'percentage': Decimal('10')} | Output: 110.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1100.00'), 'interest': Decimal('110.00')} | Output: 1210.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: AuditAgent | Input: {'Year': 2, 'Value': Decimal('1210.00')} | Output: PASSED | Status: success
+2025-12-26 13:07:33 | INFO | Agent: PercentageAgent | Input: {'value': Decimal('1210.00'), 'percentage': Decimal('10')} | Output: 121.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: ArithmeticAgent | Input: {'balance': Decimal('1210.00'), 'interest': Decimal('121.00')} | Output: 1331.00 | Status: success
+2025-12-26 13:07:33 | INFO | Agent: AuditAgent | Input: {'Year': 3, 'Value': Decimal('1331.00')} | Output: PASSED | Status: success
